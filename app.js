@@ -29,8 +29,8 @@ boxes.forEach((box)=>{
         
         checkWinner();
        
-    })
-})
+    });
+});
 
 const checkWinner=()=>{
     
@@ -59,19 +59,19 @@ const disableBoxes=()=>{
     for (let box of boxes){
         box.disabled = true;
     }
-}
+};
 
 const enableBoxes=()=>{
     for (let box of boxes){
         box.disabled = false;
         box.innerText="";
     }
-}
+};
 const resetGame=()=>{
     turno=true;
     count=0;
     enableBoxes();
-}
+};
 resetBtn.addEventListener("click",resetGame);
 
 

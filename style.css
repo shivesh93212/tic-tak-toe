@@ -38,6 +38,7 @@ body{
     border:none;
     border-radius:10px;
     cursor:pointer;
+    background-color: rgba(255, 0, 0, 0.907);
     
 }
 #head{
